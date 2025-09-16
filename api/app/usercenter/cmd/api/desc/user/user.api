@@ -1,0 +1,64 @@
+syntax = "v1"
+
+
+info(
+	title: "登陆注册"
+	desc: "登陆注册"
+	author: "linguangzhang"
+	email: "864290799@qq.com"
+	version: "v1"
+)
+
+type User {
+	Id       int64  `json:"id"`
+	Mobile   string `json:"mobile"`
+	Nickname string `json:"nickname"`
+	Sex      int64  `json:"sex"`
+	Avatar   string `json:"avatar"`
+}
+
+type (
+	LoginReq {
+		Mobile   string `json:"mobile" validate:"required,len=11,numeric"`
+		Password string `json:"password"`
+	}
+	LoginResp {
+		AccessToken  string `json:"accessToken"`
+		AccessExpire int64  `json:"accessExpire"`
+		RefreshAfter int64  `json:"refreshAfter"`
+	}
+)
+
+type (
+	RegisterReq {
+		Mobile   string `json:"mobile"`
+		Password string `json:"password"`
+	}
+	RegisterResp {
+		AccessToken  string `json:"accessToken"`
+		AccessExpire int64  `json:"accessExpire"`
+		RefreshAfter int64  `json:"refreshAfter"`
+	}
+)
+
+
+type (
+	UserInfoReq {
+
+	}
+	UserInfoResp {
+		UserInfo User `json:"userInfo"`
+	}
+)
+
+type(
+    UserInfoEditReq{
+    	Mobile   string `json:"mobile,optional"`
+    	Nickname string `json:"nickname,optional"`
+    	Sex      int64  `json:"sex,optional"`
+    	Avatar   string `json:"avatar,optional"`
+    }
+    UserInfoEditResp{
+
+    }
+)

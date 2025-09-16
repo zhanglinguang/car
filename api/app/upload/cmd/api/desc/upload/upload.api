@@ -1,0 +1,22 @@
+syntax = "v1"
+
+info(
+	title: "拼车"
+	desc: "拼车"
+	author: "linguangzhang"
+	email: "864290799@qq.com"
+	version: "v1"
+)
+type (
+	UploadFileReq {
+	    bizId     string   `form:"bizId"`
+	    fileType  string   `form:"fileType,optional"`
+	}
+	UploadFileResp {
+        url     string  `json:"url"`    // 文件访问 URL
+        name    string  `json:"name"`   // 文件原始名
+        size    int64   `json:"size"`   // 文件大小
+        bizId   string  `json:"bizId"`
+    }
+
+)

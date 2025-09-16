@@ -1,0 +1,34 @@
+Name: journeycenter.rpc
+ListenOn: 0.0.0.0:8081
+Etcd:
+  Hosts:
+  - 127.0.0.1:2379
+  Key: journeycenter.rpc
+
+
+DB:
+  DataSource: root:root@tcp(127.0.0.1:3306)/car?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
+
+
+
+Cache:
+  - Host: 127.0.0.1:6379
+
+Log:
+  Mode: file
+  Path: ./log/applet
+  Encoding: json
+  KeepDays: 3
+  Rotation: daily
+  Level: error
+  Stat: false  # 关闭 stat.log 日志记录
+  Slow: false
+
+
+
+
+#rpc service
+UsercenterRpcConf:
+  Endpoints:
+    - 127.0.0.1:8088
+  NonBlock: true

@@ -1,0 +1,100 @@
+syntax = "v1"
+
+
+info(
+	title: "拼车"
+	desc: "拼车"
+	author: "linguangzhang"
+	email: "864290799@qq.com"
+	version: "v1"
+)
+type (
+	JourneyIndexReq {
+	    LastId      string   `json:"lastId"`
+	    PageSize    int64   `json:"pageSize"`
+	    Type        string  `json:"type"`
+
+	}
+	JourneyIndexResp {
+        List      []JourneyList   `json:"list"`
+    }
+    JourneyList {
+    	Id              string    `json:"id"`
+    	Type            string    `json:"type"`
+    	Avatar          string    `json:"avatar"`
+    	Username        string    `json:"username"`
+    	Departure       string    `json:"departure"`
+    	Destination     string    `json:"destination"`
+    	DepartureTime   string    `json:"departure_time"`
+    	Seats           int64     `json:"seats"`
+    	Remark          string    `json:"remark"`
+    	Views           int64     `json:"views"`
+    	CreatedAt       string    `json:"created_at"`
+    }
+)
+
+type (
+	JourneyPublishReq {
+	    Type   string `json:"type"`   // 类型，例如 personFindCar
+    	Departure     string `json:"departure"`     // 出发地
+    	Destination   string `json:"destination"`   // 目的地
+    	DepartureTime string `json:"departureTime"` // 出发时间
+    	Remark        string `json:"remark"`        // 备注
+    	Seats         int64 `json:"seats"`         // 可用座位数
+	}
+	JourneyPublishResp {
+	}
+)
+
+type(
+    JourneyMineReq{
+	    LastId      string   `json:"lastId"`
+	    PageSize    int64   `json:"pageSize"`
+    }
+    JourneyMineResp{
+        List      []JourneyList   `json:"list"`
+    }
+)
+
+
+
+type(
+    JourneyDelReq{
+        Id   string   `json:"id"`
+
+    }
+    JourneyDelResp{
+
+    }
+)
+
+type(
+    JourneyEditReq{
+        Id   string   `json:"id"`
+        JourneyPublishReq
+
+    }
+    JourneyEditResp{
+    }
+)
+
+type(
+    JourneyDetailReq{
+        Id   string   `json:"id"`
+    }
+    JourneyDetailResp{
+        Id               string   `json:"id"`
+        Type             string   `json:"type"`
+        Departure        string   `json:"departure"`
+        Destination      string   `json:"destination"`
+        DepartureTime    string   `json:"departure_time"`
+        Seats            int64    `json:"seats"`
+        Remark           string   `json:"remark"`
+        Views            int64    `json:"views"`
+        Username         string   `json:"username"`
+        Avatar           string   `json:"avatar"`
+        Mobile           string   `json:"mobile"`
+        CreatedAt        string   `json:"created_at"`
+    }
+)
+

@@ -1,0 +1,24 @@
+Name: uploadcenter
+Host: 0.0.0.0
+Port: 8886
+
+
+
+
+JwtAuth:
+  AccessSecret: ae0536f9-6450-4606-8e13-5a19ed505da0
+  AccessExpire: 31536000
+
+
+Log:
+  Mode: file
+  Path: ./log/applet
+  Encoding: json
+  KeepDays: 3
+  MaxSize: 1
+  Rotation: size
+  Level: error
+  Stat: false  # 关闭 stat.log 日志记录
+
+
+UploadDir: /Users/linguangzhang/demo/car/app/upload/images

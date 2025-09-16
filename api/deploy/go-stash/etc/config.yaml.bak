@@ -1,0 +1,36 @@
+Clusters:
+  - Input:
+      Kafka:
+        Name: gostash
+        Brokers:
+          - "127.0.0.1:9092"
+        Topics:
+          - looklook-log
+        Group: pro
+        Consumers: 16
+    Filters:
+      - Action: remove_field
+        Fields:
+          # - message
+          - _source
+          - _type
+          - _score
+          - _id
+          - "@version"
+          - topic
+          - index
+          - beat
+          - docker_container
+          - offset
+          - prospector
+          - source
+          - stream
+          - "@metadata"
+      - Action: transfer
+        Field: message
+        Target: data
+    Output:
+      ElasticSearch:
+        Hosts:
+          - "http://127.0.0.1:9200"
+        Index: "looklook-{{yyyy-MM-dd}}"

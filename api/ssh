@@ -1,0 +1,15 @@
+goctl api go -api *.api -dir ../  -style=goZero
+
+
+goctl rpc protoc *.proto --go_out=../ --go-grpc_out=../  --zrpc_out=../
+sed -i "" 's/,omitempty//g' *.pb.go
+
+
+
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o ./app/journey/cmd/api/journeycenter ./app/journey/cmd/api/journeycenter.go
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o ./app/journey/cmd/rpc/journeycenter ./app/journey/cmd/rpc/journeycenter.go
+
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o ./app/usercenter/cmd/api/usercenter ./app/usercenter/cmd/api/usercenter.go
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o ./app/usercenter/cmd/rpc/usercenter ./app/usercenter/cmd/rpc/usercenter.go
+
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o ./app/upload/cmd/api/uploadcenter ./app/upload/cmd/api/uploadcenter.go

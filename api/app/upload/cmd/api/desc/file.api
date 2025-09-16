@@ -1,0 +1,27 @@
+syntax = "v1"
+
+info(
+	title: "行程"
+	desc: "行程"
+	author: "linguangzhang"
+	email: "864290799@qq.com"
+	version: "v1"
+)
+
+import (
+	"upload/upload.api"
+)
+
+//need login
+@server(
+	prefix: uploadcenter/v1
+	group: upload
+	jwt: JwtAuth
+	signature: false
+	middleware: IdempotencyMiddleware,IpLimitMiddleware
+)
+service uploadcenter {
+	@doc "上传文件"
+	@handler uploadFile
+	post /upload/file (UploadFileReq) returns (UploadFileResp)\
+}

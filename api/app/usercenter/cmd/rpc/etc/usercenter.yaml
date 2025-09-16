@@ -1,0 +1,30 @@
+Name: usercenter.rpc
+ListenOn: 0.0.0.0:8088
+Etcd:
+  Hosts:
+  - 127.0.0.1:2379
+  Key: usercenter.rpc
+
+JwtAuth:
+  AccessSecret: ae0536f9-6450-4606-8e13-5a19ed505da0
+  AccessExpire: 31536000
+
+
+
+DB:
+  DataSource: root:root@tcp(127.0.0.1:3306)/car?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
+
+
+Cache:
+  - Host: 127.0.0.1:6379
+
+
+Log:
+  Mode: file
+  Path: ./log/applet
+  Encoding: json
+  KeepDays: 3
+  Rotation: daily
+  Level: error
+  Stat: false  # 关闭 stat.log 日志记录
+  Slow: false

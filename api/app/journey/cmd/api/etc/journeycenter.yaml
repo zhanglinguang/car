@@ -1,0 +1,48 @@
+Name: journeycenter
+Host: 0.0.0.0
+Port: 8889
+Mode: dev
+
+
+Log:
+  Mode: file
+  Path: ./log/applet
+  Encoding: json
+  KeepDays: 3
+  Rotation: daily
+  Level: debug
+
+Middlewares:
+  Recover: true
+
+
+JwtAuth:
+  AccessSecret: ae0536f9-6450-4606-8e13-5a19ed505da0
+  AccessExpire: 31536000
+
+
+Redis:
+  Host: 127.0.0.1:6379
+  Type: node
+  Pass:
+
+
+IdempotencyConfig:
+  KeyPrefix: "idempotency"
+  CacheSeconds: 300
+  AllowStatuses:
+    - 200
+
+IpLimit:
+  KeyPrefix: iplimit
+  MaxRequests: 1
+  PeriodSeconds: 60
+
+
+
+
+#rpc service
+JourneycenterRpcConf:
+  Endpoints:
+    - 127.0.0.1:8081
+  NonBlock: true

@@ -1,0 +1,56 @@
+Name: usercenter
+Host: 0.0.0.0
+Port: 8888
+
+
+Timeout: 3000
+MaxConns: 10000
+Encoding: json
+
+
+Signature:
+    Strict: true
+    Expiry: 1h
+    PrivateKeys:
+      - Fingerprint: "1234567812345678"
+        KeyFile: "./etc/private_key.pem"
+
+#rpc service
+UsercenterRpcConf:
+  Endpoints:
+    - 127.0.0.1:8088
+  NonBlock: true
+
+JwtAuth:
+  AccessSecret: ae0536f9-6450-4606-8e13-5a19ed505da0
+  AccessExpire: 31536000
+
+
+Redis:
+  Host: 127.0.0.1:6379
+  Type: node
+  Pass:
+
+IdempotencyConfig:
+  KeyPrefix: "idempotency"
+  CacheSeconds: 300
+  AllowStatuses:
+    - 200
+
+IpLimit:
+  KeyPrefix: iplimit
+  MaxRequests: 1
+  PeriodSeconds: 60
+
+
+Log:
+  Mode: file
+  Path: ./log/applet
+  Encoding: json
+  KeepDays: 3
+  MaxSize: 1
+  Rotation: size
+  Level: error
+  Stat: false  # 关闭 stat.log 日志记录
+
+

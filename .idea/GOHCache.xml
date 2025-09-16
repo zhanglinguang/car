@@ -1,0 +1,2694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GoORMHelperCache">
+    <option name="schemaMapping">
+      <map>
+        <entry key="AsynqTask">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/order/cmd/mq/internal/mqs/deferMq/asynqTask.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="CachedResponse">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/middleware/IdempotencyMiddleware.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/IdempotencyMiddleware.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="CloseHomestayOrderHandler">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/logic/closeOrder.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Cluster">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="CodeError">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/common/xerr/errors.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Condition">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Config">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/order/cmd/mq/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/config/config.go" />
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="CreateLogic">
+          <value>
+            <set>
+              <option value="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/logic/order/createLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="CronJob">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/logic/routes.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="DLocalLogic">
+          <value>
+            <set>
+              <option value="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/logic/notify/dLocalLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="DeferCloseHomestayOrderPayload">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/jobtype/jobpayload.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="DetailLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/detailLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="EditLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/editLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="EditUserInfoLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/edituserinfologic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="EditUserInfoReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="EditUserInfoResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ElasticSearchConf">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Filter">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GenerateTokenLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/generateTokenLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GenerateTokenReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GenerateTokenResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GetUserInfoLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/getuserinfologic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GetUserInfoReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GetUserInfoResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="HomestayOrder">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/homestayOrderModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IdempotencyConfig">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/config/Idempotency.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/config/Idempotency.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IdempotencyMiddleware">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/middleware/IdempotencyMiddleware.go" />
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/middleware/idempotencyMiddleware.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/IdempotencyMiddleware.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Index">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/es/index.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IndexList">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IndexLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/indexLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/indexlogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IndexReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IndexResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IpLimitConfig">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/config/IpLimit.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/config/IpLimit.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="IpLimitMiddleware">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/middleware/IpLimitMiddleware.go" />
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/middleware/iplimitMiddleware.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/IpLimitMiddleware.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Journey">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/model/journeyModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyDelLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyDelLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeydellogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyDelReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyDelResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyDetailLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyDetailLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeydetaillogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyDetailReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyDetailResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyEditLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyEditLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeyeditlogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyEditReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyEditResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyIndexReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyIndexResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyList">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyMineLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyMineLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeyminelogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyMineReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyMineResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyPublishReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneyPublishResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JourneycenterServer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/server/journeycenterserver.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="KafkaConf">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="KqConfig">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/config/kqConfig.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="LoginLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/loginLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/loginlogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="LoginReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="LoginResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="MessageHandler">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/handler/handler.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="MqueueScheduler">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/logic/register.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="NotifyOrder">
+          <value>
+            <set>
+              <option value="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/svc/notify.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="NullJson">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/common/result/responseBean.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PaySuccessNotifyUserPayload">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/jobtype/jobpayload.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PaymentUpdateStatusMq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/order/cmd/mq/internal/mqs/kq/paymentUpdateStatus.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PublishLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/publishLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/publishlogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PublishReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PublishResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="RecordLogic">
+          <value>
+            <set>
+              <option value="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/logic/dlocal/recordLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="RegisterLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/registerLogic.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/registerlogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="RegisterReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="RegisterResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ResponseErrorBean">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/common/result/responseBean.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ResponseSuccessBean">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/common/result/responseBean.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ServiceContext">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/svc/serviceContext.go" />
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/svc/servicecontext.go" />
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/svc/servicecontext.go" />
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/svc/servicecontext.go" />
+              <option value="file://$PROJECT_DIR$/app/order/cmd/mq/internal/svc/servicecontext.go" />
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/svc/serviceContext.go" />
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/svc/serviceContext.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/svc/serviceContext.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/svc/servicecontext.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="SettleRecordHandler">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/logic/settleRecord.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPayment">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/thirdPaymentModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPaymentWxPayCallbackLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/logic/thirdPayment/thirdPaymentWxPayCallbackLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPaymentWxPayCallbackReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPaymentWxPayCallbackResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPaymentWxPayReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPaymentWxPayResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ThirdPaymentwxPayLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/payment/cmd/api/internal/logic/thirdPayment/thirdPaymentwxPayLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UnimplementedJourneycenterServer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter_grpc.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UnimplementedUsercenterServer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter_grpc.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UploadFileLogic">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/logic/upload/uploadFileLogic.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UploadFileReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UploadFileResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/upload/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="User">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/model/userModel_gen.go" />
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserAuth">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/model/userAuthModel_gen.go" />
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userAuthModel_gen.go" />
+              <option value="file://$PROJECT_DIR$/usercenter/model/userAuthModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserInfoEditReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserInfoEditResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserInfoReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserInfoResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UsercenterServer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/server/usercenterserver.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Writer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/es/writer.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="customHomestayOrderModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/homestayOrderModel.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="customJourneyModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/model/journeyModel.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="customThirdPaymentModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/thirdPaymentModel.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="customUserAuthModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/model/userAuthModel.go" />
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userAuthModel.go" />
+              <option value="file://$PROJECT_DIR$/usercenter/model/userAuthModel.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="customUserModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/model/userModel.go" />
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userModel.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultHomestayOrderModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/homestayOrderModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultJourneyModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/model/journeyModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultJourneycenter">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/journeycenter/journeycenter.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultThirdPaymentModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/thirdPaymentModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultUserAuthModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/model/userAuthModel_gen.go" />
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userAuthModel_gen.go" />
+              <option value="file://$PROJECT_DIR$/usercenter/model/userAuthModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultUserModel">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/model/userModel_gen.go" />
+              <option value="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userModel_gen.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defaultUsercenter">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/usercenter/usercenter.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="journeycenterClient">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter_grpc.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="responseRecorder">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/api/internal/middleware/IdempotencyMiddleware.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/IdempotencyMiddleware.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="usercenterClient">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter_grpc.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="valueWithIndex">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/es/writer.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="x">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go" />
+              <option value="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="scannedPathMapping">
+      <map>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/config/Idempotency.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753095131996" />
+              <option name="schema">
+                <list>
+                  <option value="IdempotencyConfig" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/config/IpLimit.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753697338001" />
+              <option name="schema">
+                <list>
+                  <option value="IpLimitConfig" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757057878026" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/journey/indexHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1754896016452" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/journey/journeyDelHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756966364387" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/journey/journeyDetailHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757584769809" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/journey/journeyEditHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757500709663" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/journey/journeyMineHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1754896039315" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/journey/publishHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757584445768" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/handler/routes.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757498371523" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/indexLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757300263845" />
+              <option name="schema">
+                <list>
+                  <option value="IndexLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyDelLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756965211300" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyDelLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyDetailLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757070064595" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyDetailLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyEditLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757499485964" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyEditLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/journeyMineLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756439141468" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyMineLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/logic/journey/publishLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757498505028" />
+              <option name="schema">
+                <list>
+                  <option value="PublishLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/middleware/IdempotencyMiddleware.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757057764568" />
+              <option name="schema">
+                <list>
+                  <option value="CachedResponse" />
+                  <option value="IdempotencyMiddleware" />
+                  <option value="responseRecorder" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/middleware/IpLimitMiddleware.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757057693971" />
+              <option name="schema">
+                <list>
+                  <option value="IpLimitMiddleware" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/svc/serviceContext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757057850660" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/internal/types/types.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757498371521" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyIndexReq" />
+                  <option value="JourneyIndexResp" />
+                  <option value="JourneyList" />
+                  <option value="JourneyPublishReq" />
+                  <option value="JourneyPublishResp" />
+                  <option value="JourneyMineReq" />
+                  <option value="JourneyMineResp" />
+                  <option value="JourneyDelReq" />
+                  <option value="JourneyDelResp" />
+                  <option value="JourneyEditReq" />
+                  <option value="JourneyEditResp" />
+                  <option value="JourneyDetailReq" />
+                  <option value="JourneyDetailResp" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/api/journeycenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757584943574" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756447089406" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/initialize/gorm.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756199452796" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/indexlogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757050638945" />
+              <option name="schema">
+                <list>
+                  <option value="IndexLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeydellogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757053251983" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyDelLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeydetaillogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757057018870" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyDetailLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeyeditlogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757500586593" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyEditLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/journeyminelogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756438867410" />
+              <option name="schema">
+                <list>
+                  <option value="JourneyMineLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/logic/publishlogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756967644246" />
+              <option name="schema">
+                <list>
+                  <option value="PublishLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/server/journeycenterserver.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757499272306" />
+              <option name="schema">
+                <list>
+                  <option value="JourneycenterServer" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/internal/svc/servicecontext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756447023699" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/journeycenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756190218161" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/journeycenter/journeycenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757499272306" />
+              <option name="schema">
+                <list>
+                  <option value="defaultJourneycenter" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter.pb.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757499276005" />
+              <option name="schema">
+                <list>
+                  <option value="PublishReq" />
+                  <option value="PublishResp" />
+                  <option value="IndexReq" />
+                  <option value="IndexResp" />
+                  <option value="IndexList" />
+                  <option value="JourneyMineReq" />
+                  <option value="JourneyMineResp" />
+                  <option value="JourneyDelReq" />
+                  <option value="JourneyDelResp" />
+                  <option value="JourneyEditReq" />
+                  <option value="JourneyEditResp" />
+                  <option value="JourneyDetailReq" />
+                  <option value="JourneyDetailResp" />
+                  <option value="x" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/cmd/rpc/pb/journeycenter_grpc.pb.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757499276006" />
+              <option name="schema">
+                <list>
+                  <option value="journeycenterClient" />
+                  <option value="UnimplementedJourneycenterServer" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/model/journeyModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756198554973" />
+              <option name="schema">
+                <list>
+                  <option value="customJourneyModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/model/journeyModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757501244893" />
+              <option name="schema">
+                <list>
+                  <option value="defaultJourneyModel" />
+                  <option value="Journey" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/journey/model/vars.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756198554973" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751346738105" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/logic/closeOrder.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751346398000" />
+              <option name="schema">
+                <list>
+                  <option value="CloseHomestayOrderHandler" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/logic/routes.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751341763954" />
+              <option name="schema">
+                <list>
+                  <option value="CronJob" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/logic/settleRecord.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751342305183" />
+              <option name="schema">
+                <list>
+                  <option value="SettleRecordHandler" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/svc/asynqServer.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751347033159" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/internal/svc/servicecontext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751347002763" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/jobtype/jobpayload.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751346560300" />
+              <option name="schema">
+                <list>
+                  <option value="DeferCloseHomestayOrderPayload" />
+                  <option value="PaySuccessNotifyUserPayload" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/jobtype/jobtype.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452586" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/job/mqueue.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751341815095" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751349363481" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/logic/register.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751350850680" />
+              <option name="schema">
+                <list>
+                  <option value="MqueueScheduler" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/logic/settleRecordJob.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751349963397" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/svc/scheduler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751350239360" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/internal/svc/servicecontext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751350288067" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/mqueue/cmd/scheduler/mqueue.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751351043042" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751255310593" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/listen/AsynqMqs.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751337360668" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/listen/kqMqs.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751021556845" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/listen/listen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751011824651" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/mqs/deferMq/asynqTask.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751346233314" />
+              <option name="schema">
+                <list>
+                  <option value="AsynqTask" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/mqs/deferMq/closeHomestayOrderState.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751270330429" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/mqs/kq/paymentUpdateStatus.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751005040695" />
+              <option name="schema">
+                <list>
+                  <option value="PaymentUpdateStatusMq" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/internal/svc/servicecontext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751004373426" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/order/cmd/mq/order.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751262004563" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751263201895" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/config/kqConfig.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452599" />
+              <option name="schema">
+                <list>
+                  <option value="KqConfig" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/handler/routes.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751004899975" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/handler/thirdPayment/thirdPaymentWxPayCallbackHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751004244217" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/handler/thirdPayment/thirdPaymentwxPayHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751444109919" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/logic/thirdPayment/thirdPaymentWxPayCallbackLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751004244218" />
+              <option name="schema">
+                <list>
+                  <option value="ThirdPaymentWxPayCallbackLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/logic/thirdPayment/thirdPaymentwxPayLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751885882672" />
+              <option name="schema">
+                <list>
+                  <option value="ThirdPaymentwxPayLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/svc/serviceContext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751272617501" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/internal/types/types.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751004244216" />
+              <option name="schema">
+                <list>
+                  <option value="ThirdPaymentWxPayReq" />
+                  <option value="ThirdPaymentWxPayResp" />
+                  <option value="ThirdPaymentWxPayCallbackReq" />
+                  <option value="ThirdPaymentWxPayCallbackResp" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/payment/cmd/api/payment.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751273235464" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756715927949" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/handler/routes.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756720098687" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/handler/upload/uploadFileHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756721661792" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/logic/upload/uploadFileLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756716723651" />
+              <option name="schema">
+                <list>
+                  <option value="UploadFileLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/middleware/idempotencyMiddleware.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756696503543" />
+              <option name="schema">
+                <list>
+                  <option value="IdempotencyMiddleware" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/middleware/iplimitMiddleware.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756696503543" />
+              <option name="schema">
+                <list>
+                  <option value="IpLimitMiddleware" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/svc/serviceContext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756711698293" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/internal/types/types.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756720098687" />
+              <option name="schema">
+                <list>
+                  <option value="UploadFileReq" />
+                  <option value="UploadFileResp" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/upload/cmd/api/uploadcenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757584993715" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/config/Idempotency.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753095131996" />
+              <option name="schema">
+                <list>
+                  <option value="IdempotencyConfig" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/config/IpLimit.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753697338001" />
+              <option name="schema">
+                <list>
+                  <option value="IpLimitConfig" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756715918359" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/handler/routes.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756455988320" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/handler/user/detailHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1754647053793" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/handler/user/editHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756456259740" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/handler/user/loginHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745229310830" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/handler/user/registerHandler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745229348728" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/detailLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753348416044" />
+              <option name="schema">
+                <list>
+                  <option value="DetailLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/editLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756712378240" />
+              <option name="schema">
+                <list>
+                  <option value="EditLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/loginLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751951758721" />
+              <option name="schema">
+                <list>
+                  <option value="LoginLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/logic/user/registerLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756810434250" />
+              <option name="schema">
+                <list>
+                  <option value="RegisterLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/IdempotencyMiddleware.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753697865043" />
+              <option name="schema">
+                <list>
+                  <option value="CachedResponse" />
+                  <option value="IdempotencyMiddleware" />
+                  <option value="responseRecorder" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/IpLimitMiddleware.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753766121986" />
+              <option name="schema">
+                <list>
+                  <option value="IpLimitMiddleware" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/middleware/jwt_auth.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1754642936108" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/svc/serviceContext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753699753480" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/internal/types/types.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756455988319" />
+              <option name="schema">
+                <list>
+                  <option value="User" />
+                  <option value="LoginReq" />
+                  <option value="LoginResp" />
+                  <option value="RegisterReq" />
+                  <option value="RegisterResp" />
+                  <option value="UserInfoReq" />
+                  <option value="UserInfoResp" />
+                  <option value="UserInfoEditReq" />
+                  <option value="UserInfoEditResp" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/api/usercenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757585071429" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1742467744367" />
+              <option name="schema">
+                <list>
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/initialize/gorm.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745229111914" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/edituserinfologic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757038390993" />
+              <option name="schema">
+                <list>
+                  <option value="EditUserInfoLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/generateTokenLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745229195465" />
+              <option name="schema">
+                <list>
+                  <option value="GenerateTokenLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/getuserinfologic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745229046873" />
+              <option name="schema">
+                <list>
+                  <option value="GetUserInfoLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/loginlogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756463775562" />
+              <option name="schema">
+                <list>
+                  <option value="LoginLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/logic/registerlogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756464418023" />
+              <option name="schema">
+                <list>
+                  <option value="RegisterLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/server/usercenterserver.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756456641367" />
+              <option name="schema">
+                <list>
+                  <option value="UsercenterServer" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/internal/svc/servicecontext.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745229066844" />
+              <option name="schema">
+                <list>
+                  <option value="ServiceContext" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter.pb.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756456643635" />
+              <option name="schema">
+                <list>
+                  <option value="User" />
+                  <option value="LoginReq" />
+                  <option value="LoginResp" />
+                  <option value="GenerateTokenReq" />
+                  <option value="GenerateTokenResp" />
+                  <option value="RegisterReq" />
+                  <option value="RegisterResp" />
+                  <option value="GetUserInfoReq" />
+                  <option value="GetUserInfoResp" />
+                  <option value="EditUserInfoReq" />
+                  <option value="EditUserInfoResp" />
+                  <option value="x" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/pb/usercenter_grpc.pb.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756456643635" />
+              <option name="schema">
+                <list>
+                  <option value="usercenterClient" />
+                  <option value="UnimplementedUsercenterServer" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/usercenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751606616774" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/cmd/rpc/usercenter/usercenter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756456641368" />
+              <option name="schema">
+                <list>
+                  <option value="defaultUsercenter" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/model/userAuthModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1739079199490" />
+              <option name="schema">
+                <list>
+                  <option value="customUserAuthModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/model/userAuthModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756464872816" />
+              <option name="schema">
+                <list>
+                  <option value="defaultUserAuthModel" />
+                  <option value="UserAuth" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/model/userModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1745215348549" />
+              <option name="schema">
+                <list>
+                  <option value="customUserModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/model/userModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757048398323" />
+              <option name="schema">
+                <list>
+                  <option value="defaultUserModel" />
+                  <option value="User" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/app/usercenter/model/vars.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1742461229140" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/ctxdata/ctxData.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1752056919073" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/globalkey/constantKey.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452618" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/globalkey/redisCacheKey.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452618" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/interceptor/rpcserver/loggerInterceptor.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751452723022" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/result/httpResult.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1753165012188" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/result/jobResult.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1744180140959" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/result/responseBean.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+              <option name="schema">
+                <list>
+                  <option value="ResponseSuccessBean" />
+                  <option value="NullJson" />
+                  <option value="ResponseErrorBean" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/tool/coinconvert.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/tool/encryption.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/tool/krand.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/tool/krand_test.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/tool/placeholders.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/uniqueid/sn.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1744616026842" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/uniqueid/sn_test.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452619" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/uniqueid/uniqueid.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452620" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/xerr/errCode.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1736921182970" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/xerr/errMsg.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1736921342167" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/common/xerr/errors.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751354096066" />
+              <option name="schema">
+                <list>
+                  <option value="CodeError" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811030" />
+              <option name="schema">
+                <list>
+                  <option value="Condition" />
+                  <option value="ElasticSearchConf" />
+                  <option value="Filter" />
+                  <option value="KafkaConf" />
+                  <option value="Cluster" />
+                  <option value="Config" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/es/index.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811030" />
+              <option name="schema">
+                <list>
+                  <option value="Index" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/es/index_test.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811030" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/es/writer.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+              <option name="schema">
+                <list>
+                  <option value="Writer" />
+                  <option value="valueWithIndex" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/addurifieldfilter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/dropfilter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/filters.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/removefieldfilter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/removefieldfilter_test.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/transferfilter.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/filter/transferfilter_test.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811031" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/handler/handler.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811032" />
+              <option name="schema">
+                <list>
+                  <option value="MessageHandler" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/go-stash/go-stash/stash/stash.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1751530811032" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/homestayOrderModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452623" />
+              <option name="schema">
+                <list>
+                  <option value="customHomestayOrderModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/homestayOrderModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452623" />
+              <option name="schema">
+                <list>
+                  <option value="defaultHomestayOrderModel" />
+                  <option value="HomestayOrder" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/thirdPaymentModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452623" />
+              <option name="schema">
+                <list>
+                  <option value="customThirdPaymentModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/thirdPaymentModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452623" />
+              <option name="schema">
+                <list>
+                  <option value="defaultThirdPaymentModel" />
+                  <option value="ThirdPayment" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userAuthModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1735282788459" />
+              <option name="schema">
+                <list>
+                  <option value="customUserAuthModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userAuthModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1735282788459" />
+              <option name="schema">
+                <list>
+                  <option value="defaultUserAuthModel" />
+                  <option value="UserAuth" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1735282779727" />
+              <option name="schema">
+                <list>
+                  <option value="customUserModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/userModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1735282779727" />
+              <option name="schema">
+                <list>
+                  <option value="defaultUserModel" />
+                  <option value="User" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/deploy/script/mysql/genModel/vars.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1733736452624" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/usercenter/model/userAuthModel.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756464811272" />
+              <option name="schema">
+                <list>
+                  <option value="customUserAuthModel" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/usercenter/model/userAuthModel_gen.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756464811272" />
+              <option name="schema">
+                <list>
+                  <option value="defaultUserAuthModel" />
+                  <option value="UserAuth" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/usercenter/model/vars.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756464811273" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$USER_HOME$/project/tiance/external-playlet-api/cmd/generate/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757908860563" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/global/constants.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757905907425" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/logic/dlocal/recordLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757907913824" />
+              <option name="schema">
+                <list>
+                  <option value="RecordLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/logic/notify/dLocalLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757905076863" />
+              <option name="schema">
+                <list>
+                  <option value="DLocalLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/logic/order/createLogic.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757904661825" />
+              <option name="schema">
+                <list>
+                  <option value="CreateLogic" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$USER_HOME$/project/tiance/external-playlet-api/playlet/internal/svc/notify.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1757906497988" />
+              <option name="schema">
+                <list>
+                  <option value="NotifyOrder" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="tableStructMapping">
+      <map>
+        <entry key="asynq_task" value="AsynqTask" />
+        <entry key="cached_response" value="CachedResponse" />
+        <entry key="close_homestay_order_handler" value="CloseHomestayOrderHandler" />
+        <entry key="cluster" value="Cluster" />
+        <entry key="code_error" value="CodeError" />
+        <entry key="condition" value="Condition" />
+        <entry key="config" value="Config" />
+        <entry key="create_logic" value="CreateLogic" />
+        <entry key="cron_job" value="CronJob" />
+        <entry key="custom_homestay_order_model" value="customHomestayOrderModel" />
+        <entry key="custom_journey_model" value="customJourneyModel" />
+        <entry key="custom_third_payment_model" value="customThirdPaymentModel" />
+        <entry key="custom_user_auth_model" value="customUserAuthModel" />
+        <entry key="custom_user_model" value="customUserModel" />
+        <entry key="d_local_logic" value="DLocalLogic" />
+        <entry key="default_homestay_order_model" value="defaultHomestayOrderModel" />
+        <entry key="default_journey_model" value="defaultJourneyModel" />
+        <entry key="default_journeycenter" value="defaultJourneycenter" />
+        <entry key="default_third_payment_model" value="defaultThirdPaymentModel" />
+        <entry key="default_user_auth_model" value="defaultUserAuthModel" />
+        <entry key="default_user_model" value="defaultUserModel" />
+        <entry key="default_usercenter" value="defaultUsercenter" />
+        <entry key="defer_close_homestay_order_payload" value="DeferCloseHomestayOrderPayload" />
+        <entry key="detail_logic" value="DetailLogic" />
+        <entry key="edit_logic" value="EditLogic" />
+        <entry key="edit_user_info_logic" value="EditUserInfoLogic" />
+        <entry key="edit_user_info_req" value="EditUserInfoReq" />
+        <entry key="edit_user_info_resp" value="EditUserInfoResp" />
+        <entry key="elastic_search_conf" value="ElasticSearchConf" />
+        <entry key="filter" value="Filter" />
+        <entry key="generate_token_logic" value="GenerateTokenLogic" />
+        <entry key="generate_token_req" value="GenerateTokenReq" />
+        <entry key="generate_token_resp" value="GenerateTokenResp" />
+        <entry key="get_user_info_logic" value="GetUserInfoLogic" />
+        <entry key="get_user_info_req" value="GetUserInfoReq" />
+        <entry key="get_user_info_resp" value="GetUserInfoResp" />
+        <entry key="homestay_order" value="HomestayOrder" />
+        <entry key="idempotency_config" value="IdempotencyConfig" />
+        <entry key="idempotency_middleware" value="IdempotencyMiddleware" />
+        <entry key="index" value="Index" />
+        <entry key="index_list" value="IndexList" />
+        <entry key="index_logic" value="IndexLogic" />
+        <entry key="index_req" value="IndexReq" />
+        <entry key="index_resp" value="IndexResp" />
+        <entry key="ip_limit_config" value="IpLimitConfig" />
+        <entry key="ip_limit_middleware" value="IpLimitMiddleware" />
+        <entry key="journey" value="Journey" />
+        <entry key="journey_del_logic" value="JourneyDelLogic" />
+        <entry key="journey_del_req" value="JourneyDelReq" />
+        <entry key="journey_del_resp" value="JourneyDelResp" />
+        <entry key="journey_detail_logic" value="JourneyDetailLogic" />
+        <entry key="journey_detail_req" value="JourneyDetailReq" />
+        <entry key="journey_detail_resp" value="JourneyDetailResp" />
+        <entry key="journey_edit_logic" value="JourneyEditLogic" />
+        <entry key="journey_edit_req" value="JourneyEditReq" />
+        <entry key="journey_edit_resp" value="JourneyEditResp" />
+        <entry key="journey_index_req" value="JourneyIndexReq" />
+        <entry key="journey_index_resp" value="JourneyIndexResp" />
+        <entry key="journey_list" value="JourneyList" />
+        <entry key="journey_mine_logic" value="JourneyMineLogic" />
+        <entry key="journey_mine_req" value="JourneyMineReq" />
+        <entry key="journey_mine_resp" value="JourneyMineResp" />
+        <entry key="journey_publish_req" value="JourneyPublishReq" />
+        <entry key="journey_publish_resp" value="JourneyPublishResp" />
+        <entry key="journeycenter_client" value="journeycenterClient" />
+        <entry key="journeycenter_server" value="JourneycenterServer" />
+        <entry key="kafka_conf" value="KafkaConf" />
+        <entry key="kq_config" value="KqConfig" />
+        <entry key="login_logic" value="LoginLogic" />
+        <entry key="login_req" value="LoginReq" />
+        <entry key="login_resp" value="LoginResp" />
+        <entry key="message_handler" value="MessageHandler" />
+        <entry key="mqueue_scheduler" value="MqueueScheduler" />
+        <entry key="notify_order" value="NotifyOrder" />
+        <entry key="null_json" value="NullJson" />
+        <entry key="pay_success_notify_user_payload" value="PaySuccessNotifyUserPayload" />
+        <entry key="payment_update_status_mq" value="PaymentUpdateStatusMq" />
+        <entry key="publish_logic" value="PublishLogic" />
+        <entry key="publish_req" value="PublishReq" />
+        <entry key="publish_resp" value="PublishResp" />
+        <entry key="record_logic" value="RecordLogic" />
+        <entry key="register_logic" value="RegisterLogic" />
+        <entry key="register_req" value="RegisterReq" />
+        <entry key="register_resp" value="RegisterResp" />
+        <entry key="response_error_bean" value="ResponseErrorBean" />
+        <entry key="response_recorder" value="responseRecorder" />
+        <entry key="response_success_bean" value="ResponseSuccessBean" />
+        <entry key="service_context" value="ServiceContext" />
+        <entry key="settle_record_handler" value="SettleRecordHandler" />
+        <entry key="third_payment" value="ThirdPayment" />
+        <entry key="third_payment_wx_pay_callback_logic" value="ThirdPaymentWxPayCallbackLogic" />
+        <entry key="third_payment_wx_pay_callback_req" value="ThirdPaymentWxPayCallbackReq" />
+        <entry key="third_payment_wx_pay_callback_resp" value="ThirdPaymentWxPayCallbackResp" />
+        <entry key="third_payment_wx_pay_req" value="ThirdPaymentWxPayReq" />
+        <entry key="third_payment_wx_pay_resp" value="ThirdPaymentWxPayResp" />
+        <entry key="third_paymentwx_pay_logic" value="ThirdPaymentwxPayLogic" />
+        <entry key="unimplemented_journeycenter_server" value="UnimplementedJourneycenterServer" />
+        <entry key="unimplemented_usercenter_server" value="UnimplementedUsercenterServer" />
+        <entry key="upload_file_logic" value="UploadFileLogic" />
+        <entry key="upload_file_req" value="UploadFileReq" />
+        <entry key="upload_file_resp" value="UploadFileResp" />
+        <entry key="user" value="User" />
+        <entry key="user_auth" value="UserAuth" />
+        <entry key="user_info_edit_req" value="UserInfoEditReq" />
+        <entry key="user_info_edit_resp" value="UserInfoEditResp" />
+        <entry key="user_info_req" value="UserInfoReq" />
+        <entry key="user_info_resp" value="UserInfoResp" />
+        <entry key="usercenter_client" value="usercenterClient" />
+        <entry key="usercenter_server" value="UsercenterServer" />
+        <entry key="value_with_index" value="valueWithIndex" />
+        <entry key="writer" value="Writer" />
+        <entry key="x" value="x" />
+      </map>
+    </option>
+    <option name="lastTimeChecked" value="1757901819066" />
+  </component>
+</project>

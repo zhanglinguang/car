@@ -1,0 +1,59 @@
+syntax = "v1"
+
+info(
+	title: "行程"
+	desc: "行程"
+	author: "linguangzhang"
+	email: "864290799@qq.com"
+	version: "v1"
+)
+
+import (
+	"journey/journey.api"
+)
+
+//no need login
+@server(
+	prefix: journeycenter/v1
+	group: journey
+	middleware: IdempotencyMiddleware,IpLimitMiddleware
+	signature: false
+
+)
+service journeycenter {
+	@doc "首页"
+	@handler index
+	post /journey/index (JourneyIndexReq) returns (JourneyIndexResp)
+
+}
+
+//need login
+@server(
+	prefix: journeycenter/v1
+	group: journey
+	jwt: JwtAuth
+	signature: false
+	middleware: IdempotencyMiddleware,IpLimitMiddleware
+)
+service journeycenter {
+	@doc "发布行程"
+	@handler publish
+	post /journey/publish (JourneyPublishReq) returns (JourneyPublishResp)
+
+	@doc "我的行程"
+	@handler journeyMine
+	post /journey/mine (JourneyMineReq) returns (JourneyMineResp)
+
+	@doc "删除行程"
+	@handler journeyDel
+	post /journey/del (JourneyDelReq) returns (JourneyDelResp)
+
+	@doc "编辑行程"
+	@handler journeyEdit
+	post /journey/edit (JourneyEditReq) returns (JourneyEditResp)
+
+	@doc "行程详情"
+	@handler journeyDetail
+	post /journey/detail (JourneyDetailReq) returns (JourneyDetailResp)
+
+}

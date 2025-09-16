@@ -1,0 +1,32 @@
+filebeat.inputs:
+  - type: log
+    enabled: true
+    scan_start: latest
+    paths:
+      - /var/lib/docker/containers/*/*-json.log
+      - /Users/linguangzhang/demo/car/app/usercenter/cmd/api/log/applet/*.log
+      - /Users/linguangzhang/demo/car/app/usercenter/cmd/rpc/log/applet/*.log
+
+filebeat.config:
+  modules:
+    path: ${path.config}/modules.d/*.yml
+    reload.enabled: false
+
+processors:
+  - add_cloud_metadata: ~
+  - add_docker_metadata: ~
+
+output.kafka:
+  enabled: true
+  hosts: ["127.0.0.1:9092"]
+  #要提前创建topic
+  topic: "looklook-log"
+  partition.hash:
+    reachable_only: true
+  compression: gzip
+  max_message_bytes: 1000000
+  required_acks: 1
+
+
+
+filebeat.registry.path: /Users/linguangzhang/demo/car/deploy/filebeat/registry

@@ -1,0 +1,94 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/publish/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "发布"
+			}
+		},
+		{
+			"path": "pages/publish/edit",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "编辑"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/mine/myTrip",
+			"style": {
+				"navigationBarTitleText": "我的行程"
+			}
+		},
+		{
+			"path": "pages/user/info",
+			"style": {
+				"navigationBarTitleText": "个人信息"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/register/index",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		}
+	],
+	// "tabBar": {
+	// 	"color": "#8a8a8a",             // 未选中时文字颜色
+	// 	"selectedColor": "#1296db",     // 选中时文字颜色
+	// 	"backgroundColor": "#ffffff",   // 背景颜色
+	// 	"borderStyle": "black",         // 上边框颜色，支持 black / white
+	// 	"custom": false,
+	// 	"list": [{
+	// 			// "iconPath": "static/image/icon_component.png",
+	// 			// "selectedIconPath": "static/image/icon_component_HL.png",
+	// 			"pagePath": "pages/index/index",
+	// 			"text": "首页2"
+
+
+	// 		},
+	// 		{
+	// 			"pagePath": "pages/publish/index",
+	// 			"text": "发布"
+	// 		},
+	// 		{
+	// 			"pagePath": "pages/mine/index",
+	// 			"text": "我的"
+	// 		}
+	// 	]
+	// },
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "拼车平台",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {},
+	"easycom": {
+		"autoscan": true,
+		// 注意一定要放在custom里，否则无效，https://ask.dcloud.net.cn/question/131175
+		"custom": {
+			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	}
+}

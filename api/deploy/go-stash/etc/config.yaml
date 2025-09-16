@@ -1,0 +1,17 @@
+Clusters:
+  - Input:
+      Kafka:
+        Name: test
+        Brokers:
+          - "127.0.0.1:9092"
+        Topics:
+          - looklook-log
+        Group: test-minimal-group1
+        Consumers: 1
+
+    Output:
+      ElasticSearch:
+        Hosts:
+          - "http://127.0.0.1:9200"
+        Index: "test-log-min-{{yyyy-MM-dd}}"
+        DeadLetterQueue: "./var/log/gostash_dlq.log"  # 写入失败记录保存
