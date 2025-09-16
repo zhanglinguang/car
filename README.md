@@ -21,6 +21,6 @@ front 前端文件
 4.项目也可以发布成各种小程序，目前测试过微信小程序是可以的。因为个人是没有资质发布拼车小程序所以只能给个h5的演示给大家。 
 
  
-演示地址：https://car.getgeo.cn  
+演示地址：https://car.getgeo.cn  ![输入图片说明](front/static/WechatIMG99.jpg)
 
 
